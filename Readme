@@ -1,0 +1,25 @@
+# Cryptography with CyberChef Project Report
+
+## 1. Introduction
+
+This project demonstrates the practical use of CyberChef for encryption, encoding, decryption, and decoding operations. The objective was to transform plaintext into encrypted ciphertext using AES encryption and then recover the original message through the reverse process.
+
+The project also explored the use of Base64 encoding to make encrypted binary data readable and transferable.
+
+# 2. Encryption Configuration
+
+## Encryption Algorithm
+
+### AES (Advanced Encryption Standard)
+
+AES is a symmetric encryption algorithm that uses the same secret key for encryption and decryption.
+
+## Parameters Used
+
+| Parameter                  | Value          |
+| -------------------------- | -------------- |
+| Algorithm                  | AES            |
+| Mode                       | CBC            |
+| Key                        | MySecureKey123 |
+| Initialization Vector (IV) | InitVector2026 |
+| Encoding                   | Base64         |
